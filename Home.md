@@ -45,4 +45,4 @@ Each document will be as follows:
 - `method` - Request method. For example: `GET`, `POST`, `PUT`, `PATCH`, `DELETE`.
 - `uri` - Request path. For example: `/api/v2/system/environment`, `/api/v2/system`.
 - `body` - Request body in the string format. For example: `"{\"group\":\"source control,file\"}"`, `"{\"include_count\":\"true\"}"`
-- `expireAt` - The date this log will be deleted. By default, 45 days after creation.
+- `expireAt` - The date this log will be deleted. By default, 45 days after creation. [MongoDB Date docs](https://docs.mongodb.com/manual/reference/method/Date/)
