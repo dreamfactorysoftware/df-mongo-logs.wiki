@@ -29,7 +29,7 @@ Each request will be stored as a separate document in the `access` collection pr
 
 Each document will be as follows:
 
-```json
+```text
 {
   "_id": ObjectId,
   "timestamp": string,
